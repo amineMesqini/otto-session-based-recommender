@@ -1,0 +1,132 @@
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# ==========================================
+# Virtual environments
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+torchgpu/
+
+# ==========================================
+# Jupyter Notebook
+# ==========================================
+.ipynb_checkpoints/
+.profile_default/
+.ipython/
+
+# ==========================================
+# Raw datasets
+# ==========================================
+data/*
+!data/.gitkeep
+
+*.jsonl
+*.parquet
+*.feather
+*.arrow
+
+# ==========================================
+# Processed data
+# ==========================================
+train_parts/
+test_parts/
+covisit_parts/
+covisit_*_parts/
+processed/
+artifacts/
+cache/
+
+# ==========================================
+# Machine learning models
+# ==========================================
+models/
+checkpoints/
+*.pkl
+*.pickle
+*.joblib
+*.model
+*.model.*
+*.pt
+*.pth
+*.ckpt
+*.ubj
+*.npy
+*.npz
+
+# ==========================================
+# Word2Vec artifacts
+# ==========================================
+w2v_corpus.txt
+w2v_aid*
+
+# ==========================================
+# Predictions and submissions
+# ==========================================
+submission*.csv
+submission*.zip
+submissions/
+predictions/
+outputs/
+
+# ==========================================
+# Compressed files
+# ==========================================
+*.zip
+*.tar
+*.tar.gz
+*.gz
+*.7z
+*.rar
+
+# ==========================================
+# Temporary files and logs
+# ==========================================
+*.tmp
+*.log
+*.bak
+*.swp
+logs/
+tmp/
+
+# ==========================================
+# Testing and code quality
+# ==========================================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# IDE and editors
+# ==========================================
+.vscode/
+.idea/
+
+# ==========================================
+# Secrets and credentials
+# ==========================================
+.env
+.env.*
+!.env.example
+kaggle.json
+credentials.json
+secrets/
+
+# ==========================================
+# Operating system
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini

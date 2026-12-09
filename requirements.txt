@@ -1,0 +1,17 @@
+
+# Data processing
+polars==2.2.0
+pyarrow==26.0.1
+numpy==2.4.4
+pandas==3.0.3
+
+# Machine learning
+xgboost==3.2.0
+gensim==4.4.0
+
+# GPU computing
+torch>=2.0
+
+# Notebook environment
+jupyterlab
+ipykernel
